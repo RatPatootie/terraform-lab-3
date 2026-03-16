@@ -23,4 +23,4 @@ terraform apply
 ### 3. Видалення ресурсів
 ```bash
 terraform destroy
-```3. terraform destroy 
+```
